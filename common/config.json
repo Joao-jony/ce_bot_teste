@@ -1,0 +1,23 @@
+{
+  "slippage": {
+    "max_price_impact_pct": 5
+  },
+  "retry": {
+    "max_attempts": 4,
+    "delay_seconds": 1
+  },
+  "intervals": {
+    "noise": [1, 4],
+    "shock": [2, 7],
+    "trend": [1, 5],
+    "mean_reversion": [2, 6],
+    "jony": [2, 4]
+  },
+  "jony": {
+    "min_profit": 0.002,
+    "trade_fraction": 0.25,
+    "max_trade": 90,
+    "min_balance": 1,
+    "max_pools_cycle": 3
+  }
+}
